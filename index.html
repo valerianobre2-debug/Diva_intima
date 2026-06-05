@@ -6,6 +6,7 @@
     <title>Diva Íntima - Lingerie Premium</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Header com banner de frete -->
@@ -16,24 +17,37 @@
 
     <!-- Navbar -->
     <nav class="navbar">
-        <div class="container">
-            <div class="logo">
-                <i class="fas fa-crown"></i>
-                <h1>Diva<br><span>ÍNTIMA</span></h1>
+        <div class="navbar-container">
+            <div class="logo-section">
+                <div class="logo">
+                    <div class="logo-text">
+                        <span class="logo-crown">♛</span>
+                        <h1>Diva<br><span>ÍNTIMA</span></h1>
+                    </div>
+                    <div class="logo-silhueta">
+                        <svg viewBox="0 0 100 150" width="50" height="70">
+                            <path d="M30,30 Q30,15 40,15 Q45,15 48,20 Q50,10 55,10 Q60,10 62,20 Q65,15 70,15 Q80,15 80,30 L80,50 Q80,60 75,65 L75,80 Q75,90 70,100 L65,120 L60,145 L40,145 L35,120 L30,100 Q25,90 25,80 L25,65 Q20,60 20,50 L20,30 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                </div>
             </div>
             
             <ul class="nav-menu">
-                <li><a href="#inicio" class="active">INÍCIO</a></li>
-                <li><a href="#colecoes">COLEÇÕES</a></li>
-                <li><a href="#produtos">PRODUTOS</a></li>
-                <li><a href="#sobre">SOBRE NÓS</a></li>
-                <li><a href="#contato">CONTATO</a></li>
+                <li><a href="#inicio" class="nav-link active">INÍCIO</a></li>
+                <li><a href="#colecoes" class="nav-link">COLEÇÕES</a></li>
+                <li><a href="#produtos" class="nav-link">PRODUTOS</a></li>
+                <li><a href="#sobre" class="nav-link">SOBRE NÓS</a></li>
+                <li><a href="#contato" class="nav-link">CONTATO</a></li>
             </ul>
 
             <div class="nav-icons">
-                <button class="icon-btn"><i class="fas fa-search"></i></button>
-                <button class="icon-btn"><i class="fas fa-user"></i></button>
-                <button class="icon-btn cart-btn">
+                <button class="icon-btn" title="Buscar">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="icon-btn" title="Minha Conta">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="icon-btn cart-btn" title="Carrinho">
                     <i class="fas fa-shopping-bag"></i>
                     <span class="cart-count">0</span>
                 </button>
@@ -45,7 +59,13 @@
     <section id="inicio" class="hero">
         <div class="hero-content">
             <h2>A <span class="highlight">elegância</span> que<br>começa por dentro</h2>
-            <div class="divider"></div>
+            
+            <div class="hero-divider">
+                <span></span>
+                <i class="fas fa-crown"></i>
+                <span></span>
+            </div>
+            
             <p>Lingeries que valorizam sua beleza, elevam sua autoestima e proporcionam conforto em cada detalhe.</p>
             
             <div class="hero-buttons">
@@ -63,16 +83,17 @@
                 <span class="dot"></span>
             </div>
         </div>
+
         <div class="hero-image">
             <div class="image-placeholder">
-                <i class="fas fa-image"></i>
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'%3E%3Crect fill='%23E8D5CC' width='400' height='500'/%3E%3Ctext x='50%' y='50%' text-anchor='middle' dy='.3em' fill='%23999' font-size='48'%3E[Imagem do Produto]%3C/text%3E%3C/svg%3E" alt="Produto Diva Íntima">
             </div>
         </div>
     </section>
 
     <!-- Diferenciais -->
     <section class="diferenciais">
-        <div class="container">
+        <div class="diferenciais-container">
             <div class="diferencial-card">
                 <i class="fas fa-gem"></i>
                 <h3>Qualidade Premium</h3>
@@ -98,36 +119,40 @@
 
     <!-- Coleções -->
     <section id="colecoes" class="colecoes">
-        <div class="container">
-            <h2>NOSSAS COLEÇÕES</h2>
+        <div class="colecoes-container">
+            <h2 class="section-title">NOSSAS COLEÇÕES</h2>
+            
             <div class="colecoes-grid">
                 <div class="colecao-card">
                     <div class="colecao-image">
-                        <i class="fas fa-image"></i>
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23D4A5A5' width='300' height='300'/%3E%3C/svg%3E" alt="Lingeries">
                     </div>
                     <h3>Lingeries</h3>
                     <p>Conjuntos rendados, básicos e premium.</p>
                     <p class="preco">A partir de <span>R$ 49,90</span></p>
                 </div>
+
                 <div class="colecao-card">
                     <div class="colecao-image">
-                        <i class="fas fa-image"></i>
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23C9A5A5' width='300' height='300'/%3E%3C/svg%3E" alt="Moda Noite">
                     </div>
                     <h3>Moda Noite</h3>
                     <p>Camisolas, robes e pijamas sofisticados.</p>
                     <p class="preco">A partir de <span>R$ 59,90</span></p>
                 </div>
+
                 <div class="colecao-card">
                     <div class="colecao-image">
-                        <i class="fas fa-image"></i>
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23332D2D' width='300' height='300'/%3E%3C/svg%3E" alt="Linha Sensual">
                     </div>
                     <h3>Linha Sensual</h3>
                     <p>Peças especiais para momentos inesquecíveis.</p>
                     <p class="preco">A partir de <span>R$ 69,90</span></p>
                 </div>
+
                 <div class="colecao-card">
                     <div class="colecao-image">
-                        <i class="fas fa-image"></i>
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300'%3E%3Crect fill='%23BFA5A5' width='300' height='300'/%3E%3C/svg%3E" alt="Modeladores">
                     </div>
                     <h3>Modeladores</h3>
                     <p>Conforto e valorização da silhueta.</p>
@@ -139,7 +164,7 @@
 
     <!-- Ofertas -->
     <section id="produtos" class="ofertas">
-        <div class="container">
+        <div class="ofertas-container">
             <div class="oferta-card">
                 <i class="fas fa-gift"></i>
                 <h3>10% OFF NA PRIMEIRA COMPRA</h3>
@@ -160,27 +185,36 @@
 
     <!-- Footer -->
     <footer id="contato" class="footer">
-        <div class="container">
+        <div class="footer-content">
             <div class="footer-section">
                 <h4>DIVA ÍNTIMA</h4>
                 <p>Mais que lingerie, uma experiência de autoestima e bem-estar. Sinta-se linda, todos os dias.</p>
             </div>
+
             <div class="footer-section">
                 <h4>SIGA-NOS</h4>
                 <div class="social-links">
-                    <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a>
-                    <a href="#" class="social-btn"><i class="fas fa-shopping-bag"></i></a>
+                    <a href="#" class="social-btn" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-btn" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="social-btn" title="Loja">
+                        <i class="fas fa-shopping-bag"></i>
+                    </a>
                 </div>
             </div>
+
             <div class="footer-section">
                 <h4>FALE CONOSCO</h4>
                 <p><i class="fas fa-phone"></i> (71) 99999-9999</p>
                 <p><i class="fas fa-envelope"></i> contato@divaíntima.com.br</p>
             </div>
         </div>
+
         <div class="footer-bottom">
-            <p>&copy; 2026 Diva Íntima. Todos os direitos reservados.</p>
+            <p><i class="fas fa-lock"></i> © 2026 Diva Íntima. Todos os direitos reservados.</p>
         </div>
     </footer>
 
