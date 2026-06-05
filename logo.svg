@@ -1,0 +1,58 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Círculo de fundo -->
+  <circle cx="200" cy="200" r="180" fill="#f5e6e0"/>
+  
+  <!-- Rosa decorativa esquerda -->
+  <g transform="translate(80, 120)">
+    <circle cx="0" cy="0" r="3" fill="#c94563"/>
+    <ellipse cx="-5" cy="-8" rx="4" ry="6" fill="#c94563" opacity="0.8"/>
+    <ellipse cx="5" cy="-8" rx="4" ry="6" fill="#c94563" opacity="0.8"/>
+    <ellipse cx="-8" cy="0" rx="4" ry="6" fill="#c94563" opacity="0.6"/>
+    <ellipse cx="8" cy="0" rx="4" ry="6" fill="#c94563" opacity="0.6"/>
+    <path d="M0,8 Q-3,15 -5,20 Q0,18 5,20 Q3,15 0,8" fill="#2d5016" opacity="0.7"/>
+  </g>
+  
+  <!-- Coroa -->
+  <g transform="translate(200, 85)">
+    <!-- Haste da coroa -->
+    <path d="M-40,15 Q-30,0 -15,-5 Q0,-10 15,-5 Q30,0 40,15" stroke="#c94563" stroke-width="2" fill="none"/>
+    <!-- Pontas da coroa -->
+    <circle cx="-35" cy="8" r="2.5" fill="#c94563"/>
+    <circle cx="0" cy="-8" r="3.5" fill="#c94563"/>
+    <circle cx="35" cy="8" r="2.5" fill="#c94563"/>
+    <!-- Brilhos -->
+    <circle cx="-8" cy="-15" r="1.5" fill="#c94563" opacity="0.5"/>
+    <circle cx="8" cy="-15" r="1.5" fill="#c94563" opacity="0.5"/>
+  </g>
+  
+  <!-- Silhueta feminina direita -->
+  <g transform="translate(310, 110)">
+    <!-- Cabeça -->
+    <circle cx="0" cy="0" r="4" fill="none" stroke="#c94563" stroke-width="1.5"/>
+    <!-- Pescoço -->
+    <line x1="0" y1="4" x2="0" y2="8" stroke="#c94563" stroke-width="1.5"/>
+    <!-- Ombros e corpo -->
+    <path d="M-8,10 Q-10,18 -8,28 L-2,45 L2,45 L8,28 Q10,18 8,10 Z" fill="none" stroke="#c94563" stroke-width="1.5"/>
+    <!-- Curva feminina -->
+    <ellipse cx="-6" cy="20" rx="3" ry="6" fill="none" stroke="#c94563" stroke-width="1" opacity="0.6"/>
+    <ellipse cx="6" cy="20" rx="3" ry="6" fill="none" stroke="#c94563" stroke-width="1" opacity="0.6"/>
+  </g>
+  
+  <!-- Texto "Diva" -->
+  <text x="200" y="180" font-family="'Playfair Display', serif" font-size="72" font-weight="700" 
+        fill="#c94563" text-anchor="middle" letter-spacing="-2">Diva</text>
+  
+  <!-- Texto "ÍNTIMA" -->
+  <text x="200" y="210" font-family="'Poppins', sans-serif" font-size="20" font-weight="600" 
+        fill="#c94563" text-anchor="middle" letter-spacing="3">ÍNTIMA</text>
+  
+  <!-- Divisor decorativo -->
+  <line x1="80" y1="235" x2="320" y2="235" stroke="#c94563" stroke-width="1" opacity="0.4"/>
+  <text x="200" y="245" font-family="'Poppins', sans-serif" font-size="12" font-weight="300"
+        fill="#c94563" text-anchor="middle" opacity="0.8">A elegância que começa por dentro</text>
+  
+  <!-- Enfeites do divisor -->
+  <circle cx="190" cy="235" r="1.5" fill="#c94563" opacity="0.5"/>
+  <circle cx="200" cy="235" r="2" fill="#c94563" opacity="0.5"/>
+  <circle cx="210" cy="235" r="1.5" fill="#c94563" opacity="0.5"/>
+</svg>
