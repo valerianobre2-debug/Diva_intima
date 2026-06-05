@@ -47,7 +47,7 @@ body {
     position: sticky;
     top: 0;
     z-index: 100;
-    padding: 12px 0;
+    padding: 10px 0;
 }
 
 .navbar-container {
@@ -77,7 +77,7 @@ body {
 }
 
 .logo-img {
-    height: 70px;
+    height: 100px;
     width: auto;
     max-width: 100%;
 }
@@ -582,7 +582,7 @@ body {
     }
 
     .logo-img {
-        height: 60px;
+        height: 85px;
     }
 
     .diferenciais-container {
@@ -609,7 +609,7 @@ body {
     }
 
     .logo-img {
-        height: 50px;
+        height: 75px;
     }
 
     .hero {
@@ -669,7 +669,7 @@ body {
 
 @media (max-width: 480px) {
     .logo-img {
-        height: 40px;
+        height: 60px;
     }
 
     .hero-content h2 {
