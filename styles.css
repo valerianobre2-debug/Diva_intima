@@ -29,7 +29,11 @@ h1,h2,h3{font-family:var(--font-serif);font-weight:600;text-wrap:balance;margin:
 .strip{background:var(--rose);color:#FFF8F4;font-size:13px;text-align:center}
 .strip .wrap{padding-block:7px}
 
-header.top{position:sticky;top:0;z-index:30;background:var(--surface);border-bottom:1px solid var(--line)}
+header.top{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand-logo{display:block;flex:none}
+.brand-logo img{display:block;height:64px;width:auto}
+.foot-logo{display:block;height:80px;width:auto}
+@media (max-width:480px){.brand-logo img{height:48px}}
 header.top .wrap{display:flex;align-items:center;gap:18px;padding-block:10px}
 .brand{font-family:var(--font-script);font-size:34px;color:var(--rose);line-height:1;text-decoration:none;white-space:nowrap}
 .brand small{font-family:var(--font-serif);font-size:13px;letter-spacing:.3em;margin-left:6px;color:var(--muted)}
