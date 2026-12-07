@@ -1,215 +1,150 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diva Íntima - Lingerie Premium</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diva Íntima</title>
+<meta name="description" content="Diva Íntima — lingerie, pijamas e moda íntima em Salvador. Escolha suas peças e faça o pedido pelo WhatsApp.">
+<meta name="theme-color" content="#FEECE2">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Header com banner de frete -->
-    <div class="banner-frete">
-        <i class="fas fa-truck"></i>
-        <span>Frete rápido para Salvador e Região Metropolitana</span>
+
+<div class="strip"><div class="wrap">Entrega em Salvador e Região Metropolitana · Envio para todo o Brasil</div></div>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#inicio" aria-label="Diva Íntima, início">Diva<small>ÍNTIMA</small></a>
+  <nav class="links" aria-label="Seções">
+    <a href="#colecao">Coleção</a><a href="#como-comprar">Como comprar</a><a href="#medidas">Medidas</a><a href="#contato">Contato</a>
+  </nav>
+  <label class="search" for="q">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input id="q" type="search" placeholder="Buscar peça" autocomplete="off">
+  </label>
+  <button class="bag-btn" id="openBag" type="button" aria-label="Abrir sacola">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+    <span class="count" id="bagCount">0</span>
+  </button>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+  <div class="logo-frame"><img src="logo.jpg" alt="Diva Íntima — A elegância que começa por dentro" width="800" height="513"></div>
+  <div class="hero-copy">
+    <span class="eyebrow">Moda íntima · Salvador</span>
+    <h1>Lingerie que veste bem <em>do P ao G3</em></h1>
+    <p>Sutiãs, calcinhas, conjuntos e pijamas para o dia a dia e para as noites especiais. Escolha suas peças aqui e finalize o pedido com a gente no WhatsApp.</p>
+    <div class="cta-row">
+      <a class="btn btn-main" href="#colecao">Ver coleção</a>
+      <a class="btn btn-line js-wa" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
     </div>
+  </div>
+</div></section>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="navbar-container">
-            <div class="logo-section">
-                <a href="#" class="logo-link">
-                    <img src="logo.svg" alt="Diva Íntima" class="logo-img">
-                </a>
-            </div>
-            
-            <ul class="nav-menu">
-                <li><a href="#inicio" class="nav-link active">INÍCIO</a></li>
-                <li><a href="#colecoes" class="nav-link">COLEÇÕES</a></li>
-                <li><a href="#produtos" class="nav-link">PRODUTOS</a></li>
-                <li><a href="#sobre" class="nav-link">SOBRE NÓS</a></li>
-                <li><a href="#contato" class="nav-link">CONTATO</a></li>
-            </ul>
+<section class="perks"><div class="wrap">
+  <div class="perk"><b>Embalagem discreta</b><span>Sua compra chega sem identificação do conteúdo.</span></div>
+  <div class="perk"><b>Do P ao G3</b><span>Modelagens pensadas para todos os corpos.</span></div>
+  <div class="perk"><b>Entrega em Salvador</b><span>Ou retire com a gente, combinado pelo WhatsApp.</span></div>
+  <div class="perk"><b>Atendimento de perto</b><span>Tire dúvida de tamanho antes de comprar.</span></div>
+</div></section>
 
-            <div class="nav-icons">
-                <button class="icon-btn" title="Buscar">
-                    <i class="fas fa-search"></i>
-                </button>
-                <button class="icon-btn" title="Minha Conta">
-                    <i class="fas fa-user"></i>
-                </button>
-                <button class="icon-btn cart-btn" title="Carrinho">
-                    <i class="fas fa-shopping-bag"></i>
-                    <span class="cart-count">0</span>
-                </button>
-            </div>
-        </div>
-    </nav>
+<section class="shop" id="colecao"><div class="wrap">
+  <div class="shop-head">
+    <div><span class="eyebrow">Coleção</span><h2>Escolha suas peças</h2></div>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+  </div>
+  <p class="empty-search" id="noResults" hidden>Nenhuma peça encontrada. Tente outra palavra ou chame a gente no WhatsApp.</p>
+  <div class="grid" id="grid"></div>
+</div></section>
 
-    <!-- Hero Section -->
-    <section id="inicio" class="hero">
-        <div class="hero-content">
-            <h2>A <span class="highlight">elegância</span> que<br>começa por dentro</h2>
-            
-            <div class="hero-divider">
-                <span></span>
-                <i class="fas fa-crown"></i>
-                <span></span>
-            </div>
-            
-            <p>Lingeries que valorizam sua beleza, elevam sua autoestima e proporcionam conforto em cada detalhe.</p>
-            
-            <div class="hero-buttons">
-                <button class="btn btn-primary">
-                    <i class="fas fa-crown"></i> VER COLEÇÃO
-                </button>
-                <button class="btn btn-secondary">
-                    <i class="fab fa-whatsapp"></i> CHAMAR NO WHATSAPP
-                </button>
-            </div>
+<section class="band"><div class="wrap">
+  <div id="como-comprar">
+    <span class="eyebrow">Como comprar</span>
+    <h2>Do carrinho ao WhatsApp</h2>
+    <ol class="steps">
+      <li><div><b>Escolha peça e tamanho</b><span>Toque na peça para ver detalhes, escolha o tamanho e adicione à sacola.</span></div></li>
+      <li><div><b>Confira a sacola</b><span>Informe seu nome e como quer receber: retirada, entrega em Salvador ou Correios.</span></div></li>
+      <li><div><b>Envie o pedido</b><span>A mensagem vai pronta para o nosso WhatsApp. Lá combinamos o pagamento e a entrega.</span></div></li>
+    </ol>
+  </div>
+  <div id="medidas">
+    <span class="eyebrow">Guia de medidas</span>
+    <h2>Qual é o meu tamanho?</h2>
+    <div class="table-box"><table>
+      <thead><tr><th>Tam.</th><th>Sutiã</th><th>Busto (cm)</th><th>Quadril (cm)</th></tr></thead>
+      <tbody>
+        <tr><td>P</td><td>40–42</td><td>84–90</td><td>90–96</td></tr>
+        <tr><td>M</td><td>44</td><td>91–96</td><td>97–102</td></tr>
+        <tr><td>G</td><td>46</td><td>97–102</td><td>103–108</td></tr>
+        <tr><td>GG</td><td>48</td><td>103–108</td><td>109–114</td></tr>
+        <tr><td>G1–G3</td><td>50–54</td><td>109–124</td><td>115–130</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Meça o busto na parte mais cheia e o quadril na parte mais larga. Ficou entre dois tamanhos? Chame no WhatsApp que a gente ajuda.</p>
+  </div>
+</div></section>
+</main>
 
-            <div class="carousel-dots">
-                <span class="dot active"></span>
-                <span class="dot"></span>
-                <span class="dot"></span>
-            </div>
-        </div>
+<footer id="contato"><div class="wrap">
+  <div class="foot-brand">
+    <span class="brand">Diva<small>ÍNTIMA</small></span>
+    <p>A elegância que começa por dentro.</p>
+  </div>
+  <div class="foot-col">
+    <h3>Fale com a gente</h3>
+    <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp <span class="js-wa-num"></span></a>
+    <a class="js-ig" href="#" target="_blank" rel="noopener">Instagram <span class="js-ig-user"></span></a>
+  </div>
+  <div class="foot-col">
+    <h3>Loja</h3>
+    <span>Salvador – BA</span>
+    <span>Troca em até 7 dias, peça sem uso e com etiqueta</span>
+  </div>
+  <p class="copy">© <span id="year">2026</span> Diva Íntima</p>
+</div></footer>
 
-        <div class="hero-image">
-            <div class="image-placeholder">
-                <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=500&h=700&fit=crop&crop=faces" alt="Lingerie Premium - Diva Íntima" loading="lazy">
-            </div>
-        </div>
-    </section>
+<a class="wa-float js-wa" href="#" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.6 3.6 0 00-1.1 2.7 6.3 6.3 0 001.3 3.3 14.4 14.4 0 005.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 002.2-1.5 2.7 2.7 0 00.2-1.5c-.1-.2-.3-.3-.6-.5z"/></svg>
+</a>
 
-    <!-- Diferenciais -->
-    <section class="diferenciais">
-        <div class="diferenciais-container">
-            <div class="diferencial-card">
-                <i class="fas fa-gem"></i>
-                <h3>Qualidade Premium</h3>
-                <p>Peças selecionadas com acabamento impecável.</p>
-            </div>
-            <div class="diferencial-card">
-                <i class="fas fa-heart"></i>
-                <h3>Conforto</h3>
-                <p>Modelagens pensadas para o dia a dia.</p>
-            </div>
-            <div class="diferencial-card">
-                <i class="fas fa-truck"></i>
-                <h3>Entrega Rápida</h3>
-                <p>Receba seus produtos com segurança.</p>
-            </div>
-            <div class="diferencial-card">
-                <i class="fas fa-headset"></i>
-                <h3>Atendimento Humanizado</h3>
-                <p>Estamos sempre prontos para ajudar você.</p>
-            </div>
-        </div>
-    </section>
+<!-- Detalhe da peça -->
+<div class="scrim" id="scrim" hidden></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <button class="x" id="closeModal" type="button" aria-label="Fechar">×</button>
+  <div class="m-art" id="mArt"></div>
+  <div class="m-info">
+    <span class="eyebrow" id="mCat"></span>
+    <h2 id="mTitle"></h2>
+    <p class="m-price" id="mPrice"></p>
+    <p class="m-desc" id="mDesc"></p>
+    <div class="m-group"><span class="m-label">Tamanho</span><div class="sizes" id="mSizes" role="group" aria-label="Tamanho"></div></div>
+    <div class="m-group" id="mColorsWrap"><span class="m-label">Cor</span><div class="sizes" id="mColors" role="group" aria-label="Cor"></div></div>
+    <p class="hint" id="mHint"></p>
+    <button class="btn btn-main wide" id="mAdd" type="button">Adicionar à sacola</button>
+    <a class="m-measure" href="#medidas" id="mMeasure">Ver guia de medidas</a>
+  </div>
+</div>
 
-    <!-- Coleções -->
-    <section id="colecoes" class="colecoes">
-        <div class="colecoes-container">
-            <h2 class="section-title">NOSSAS COLEÇÕES</h2>
-            
-            <div class="colecoes-grid">
-                <div class="colecao-card">
-                    <div class="colecao-image">
-                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&h=500&fit=crop" alt="Lingeries - Conjuntos rendados premium" loading="lazy">
-                    </div>
-                    <h3>Lingeries</h3>
-                    <p>Conjuntos rendados, básicos e premium.</p>
-                    <p class="preco">A partir de <span>R$ 49,90</span></p>
-                </div>
+<!-- Sacola -->
+<aside class="drawer" id="drawer" hidden aria-label="Sacola">
+  <div class="drawer-head"><h2>Sua sacola</h2><button class="x" id="closeBag" type="button" aria-label="Fechar">×</button></div>
+  <div class="drawer-body" id="bagBody"></div>
+  <div class="drawer-foot" id="bagFoot">
+    <label class="field" for="cName">Seu nome<input id="cName" autocomplete="name" placeholder="Ex.: Ana Paula"></label>
+    <label class="field" for="cShip">Como quer receber
+      <select id="cShip"><option>Retirar com a loja</option><option>Entrega em Salvador</option><option>Envio pelos Correios</option></select></label>
+    <div class="total"><span>Total</span><b id="bagTotal">R$ 0,00</b></div>
+    <a class="btn btn-main wide" id="waLink" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+    <button class="linkish" id="copyMsg" type="button">Copiar texto do pedido</button>
+  </div>
+</aside>
 
-                <div class="colecao-card">
-                    <div class="colecao-image">
-                        <img src="https://images.unsplash.com/photo-1506751590340-604bfed4e298?w=500&h=500&fit=crop" alt="Moda Noite - Camisolas e robes sofisticados" loading="lazy">
-                    </div>
-                    <h3>Moda Noite</h3>
-                    <p>Camisolas, robes e pijamas sofisticados.</p>
-                    <p class="preco">A partir de <span>R$ 59,90</span></p>
-                </div>
+<div class="toast" id="toast" role="status" hidden></div>
 
-                <div class="colecao-card">
-                    <div class="colecao-image">
-                        <img src="https://images.unsplash.com/photo-1488747807830-63789f68bb65?w=500&h=500&fit=crop" alt="Linha Sensual - Lingerie preta e sensual" loading="lazy">
-                    </div>
-                    <h3>Linha Sensual</h3>
-                    <p>Peças especiais para momentos inesquecíveis.</p>
-                    <p class="preco">A partir de <span>R$ 69,90</span></p>
-                </div>
-
-                <div class="colecao-card">
-                    <div class="colecao-image">
-                        <img src="https://images.unsplash.com/photo-1515594668983-afd266dd1d28?w=500&h=500&fit=crop" alt="Modeladores - Corsets e cintas modeladoras" loading="lazy">
-                    </div>
-                    <h3>Modeladores</h3>
-                    <p>Conforto e valorização da silhueta.</p>
-                    <p class="preco">A partir de <span>R$ 79,90</span></p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Ofertas -->
-    <section id="produtos" class="ofertas">
-        <div class="ofertas-container">
-            <div class="oferta-card">
-                <i class="fas fa-gift"></i>
-                <h3>10% OFF NA PRIMEIRA COMPRA</h3>
-                <p>Use o cupom: <span class="cupom">DIVA10</span></p>
-            </div>
-            <div class="oferta-card">
-                <i class="fas fa-credit-card"></i>
-                <h3>PARCELE EM ATÉ 6X SEM JUROS</h3>
-                <p>Em compras acima de R$ 99,00</p>
-            </div>
-            <div class="oferta-card">
-                <i class="fas fa-shield-alt"></i>
-                <h3>COMPRA 100% SEGURA</h3>
-                <p>Seus dados protegidos</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer id="contato" class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>DIVA ÍNTIMA</h4>
-                <p>Mais que lingerie, uma experiência de autoestima e bem-estar. Sinta-se linda, todos os dias.</p>
-            </div>
-
-            <div class="footer-section">
-                <h4>SIGA-NOS</h4>
-                <div class="social-links">
-                    <a href="#" class="social-btn" title="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="#" class="social-btn" title="WhatsApp">
-                        <i class="fab fa-whatsapp"></i>
-                    </a>
-                    <a href="#" class="social-btn" title="Loja">
-                        <i class="fas fa-shopping-bag"></i>
-                    </a>
-                </div>
-            </div>
-
-            <div class="footer-section">
-                <h4>FALE CONOSCO</h4>
-                <p><i class="fas fa-phone"></i> (71) 99999-9999</p>
-                <p><i class="fas fa-envelope"></i> contato@divaíntima.com.br</p>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <p><i class="fas fa-lock"></i> © 2026 Diva Íntima. Todos os direitos reservados.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
